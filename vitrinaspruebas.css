@@ -124,7 +124,7 @@ body {
     text-align: center;
     width: 0%;
     height: auto;
-    margin-left:  200px;
+    margin-left:  150px;
     
 
 }
@@ -200,7 +200,7 @@ body {
     text-decoration: none;
     margin: 0 10px;
     font-size: 14px;
-    padding: 6px 10px;
+    padding: 8px 10px;
     border: 1px solid gold;
     border-radius: 4px;
 }
