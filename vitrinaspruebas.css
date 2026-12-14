@@ -231,7 +231,11 @@ body {
         display: none;
     }
 
+.search-center {
+   position: absolute;
+    left:100%;
 
+}
 
 .logo {
     color: rgb(255, 204, 0);
@@ -243,7 +247,7 @@ body {
     margin-left:100px;
     
 
-}
+    }
 
     .footer {
         display: none;
