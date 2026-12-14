@@ -234,6 +234,8 @@ body {
 .search-center {
    position: absolute;
     margin:auto
+    width: 100%;
+    height: 100%;
 
 }
 
