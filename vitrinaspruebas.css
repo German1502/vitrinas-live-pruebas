@@ -233,7 +233,7 @@ body {
 
 .search-center {
    position: absolute;
-    left:100%;
+    margin:auto
 
 }
 
