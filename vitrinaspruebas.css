@@ -1,0 +1,211 @@
+body {
+    
+
+    font-family: Arial, sans-serif;
+    background-color: #000; /* negro suave */
+    color: #fff; /* Blanco */
+    padding-top: 100px !important;
+    position:relative;
+    
+}
+
+
+.top-bar {
+    width: 100%;
+    height: 65px;
+    background: #000000;
+    border-bottom: 2px solid #f1c40f;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 9999;
+    margin-bottom:0px;
+
+}
+
+.titulo-vitrinas {
+
+    text-align: left;
+    color:gold;
+    font-size: 25px;
+    font-weight: bold;
+    margin-top: 30px;
+    margin-left: 195px;
+    letter-spacing: 4px;
+    width: 25%;
+    position: absolute;
+    z-index: 10000;
+    margin-top: 25px;
+    
+
+}
+
+
+.logo-right img {
+    height: 75px;
+    width: auto;
+}
+
+.logo-right {
+    margin-top: 10px;
+    padding-left: 100px; /* ← agrega esto */
+}
+
+.search-center {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+   
+}
+
+.search-btn {
+    background: transparent;
+    border: 1px solid gold;
+    color: gold;
+    font-size: 22px;
+    cursor: pointer;   
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.search-btn:hover {
+    background: gold;
+    color: black;
+}
+
+
+.search-box input {
+    width: 0;
+    opacity: 0;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.search-box:hover input,
+.search-box:focus-within input {
+    width: 200px;
+    opacity: 1;
+    padding: 8px;
+    border: 1px solid gold;
+
+}
+.menu-right{
+    margin-right: 100px;
+}
+
+.menu-right ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+.menu-right li a {
+    color: gold;
+    font-size: 17px;
+    font-weight: 12 bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.menu-right li a:hover {
+    color: white;
+}
+
+.logo {
+    color: rgb(255, 204, 0);
+    margin-top: -90px;
+    margin-bottom: 240px;
+    text-align: center;
+    width: 0%;
+    height: auto;
+    margin-left:  200px;
+    
+
+}
+
+
+
+.titulo-vitrinas-central {
+    color:  rgb(255, 200, 0);; / * dorado */   
+    text-align: left;
+    font-size: 140px;
+    font-weight: bold;
+    margin-left: 490px;
+    letter-spacing: 4px;
+    position: absolute;
+    z-index: 10000;
+    text-align: center;
+    margin-top: -350px;
+    margin-bottom: -2000px;
+
+}
+
+
+
+
+.footer {
+    background-color: black;
+    border-top: 2px solid gold;
+    padding: 40px 0px;
+    text-align: center;
+    margin-top: -80px;
+    margin-left: 0px;
+    width: 100%;
+}
+
+.footer-content p {
+    color:  gold;
+    font-size: 16px;
+    margin-bottom: -100px;
+    margin-left: 0px;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin-right:1000px;
+    margin-top: 50px ;
+}
+
+.footer-links li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+.footer-links li a {
+    color: gold;
+    text-decoration: none;
+    font-size: 18px;
+
+}
+
+.footer-links li a:hover {
+    color: #ffd700; /* dorado suave */
+}
+
+.social-icons {
+    width: 20%;
+    margin-top: -30px;
+    margin-left: 1200px;
+}
+
+.social-icons a {
+    color: gold;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 14px;
+    padding: 6px 10px;
+    border: 1px solid gold;
+    border-radius: 4px;
+}
+
+.social-icons a:hover {
+    background-color: gold;
+    color: black;
+}
