@@ -213,7 +213,23 @@ body {
 
 @media (max-width: 768px) {
 
+    .top-bar {
+        justify-content: center;
+    }
 
+    .menu-right {
+        display: none;
+    }
+
+    .titulo-vitrinas {
+        display: none;
+    }
+
+    .footer {
+        display: none;
+    }
+
+    
 .logo {
     color: rgb(255, 204, 0);
     margin-top: 200px;
