@@ -231,9 +231,10 @@ body {
         display: none;
     }
     
+
 .search-center{
     position: relative;
-    left: 0;
+    left: -300;
     transform: none;
     width: 100%;
     display: flex;
