@@ -214,26 +214,26 @@ body {
 @media (max-width: 768px) {
 
 .search-center {
-display:none;
+display: none;
 }
 
 .search-btn {
-display:none;
+display: none;
 }
 
 .search-btn:hover {
-display:none;
+display: none;
 }
 
 
 .search-box input {
-display:none;
+display: none;
 }
 
 .search-box:hover input,
 .search-box:focus-within input {
 
-display:none;
+display: none;
 
 }
 
