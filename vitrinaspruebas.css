@@ -240,16 +240,7 @@ body {
     }
     
 
-.search-center{
-    position: relative;
-    left: -300;
-    transform: none;
-    width: 100%;
-    display: flex;
-    justify-content: center;
-    margin-top: 60px;
 
- }
 
 .logo {
     color: rgb(255, 204, 0);
