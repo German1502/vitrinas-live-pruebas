@@ -212,16 +212,17 @@ body {
 
 
 @media (max-width: 768px) {
+
 .search-center {
-Display:none;
+display:none;
 }
 
 .search-btn {
-Display:none;
+display:none;
 }
 
 .search-btn:hover {
-Display:none;
+display:none;
 }
 
 
@@ -231,6 +232,7 @@ display:none;
 
 .search-box:hover input,
 .search-box:focus-within input {
+
 display:none;
 
 }
