@@ -212,13 +212,27 @@ body {
 
 
 @media (max-width: 768px) {
-    .search-center {
-    display:none
+.search-center {
+Display:none;
 }
 
 .search-btn {
- 
-    display:none
+Display:none;
+}
+
+.search-btn:hover {
+Display:none;
+}
+
+
+.search-box input {
+display:none;
+}
+
+.search-box:hover input,
+.search-box:focus-within input {
+display:none;
+
 }
 
     .logo-right img {
