@@ -25,6 +25,17 @@ body {
     z-index: 9999;
     margin-bottom:0px;
 
+
+}
+
+.logo-right img {
+    height: 75px;
+    width: auto;
+}
+
+.logo-right {
+    margin-top: 10px;
+    padding-left: 80px; /* ← agrega esto */
 }
 
 .titulo-vitrinas {
@@ -45,15 +56,7 @@ body {
 }
 
 
-.logo-right img {
-    height: 75px;
-    width: auto;
-}
 
-.logo-right {
-    margin-top: 10px;
-    padding-left: 90px; /* ← agrega esto */
-}
 
 .search-center {
    position: absolute;
