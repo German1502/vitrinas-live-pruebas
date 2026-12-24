@@ -93,7 +93,7 @@ body {
 
 }
 .menu-right{
-    margin-right: 100px;
+    margin-right: 95px;
 }
 
 .menu-right ul {
@@ -120,10 +120,9 @@ body {
     color: rgb(255, 204, 0);
     margin-top: -90px;
     margin-bottom: 240px;
-    text-align: center;
     width: 100%;
     height: auto;
-    margin-left:200px;
+    margin-left:190px;
     
 
 }
