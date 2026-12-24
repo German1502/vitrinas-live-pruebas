@@ -57,7 +57,7 @@ body {
 
 .search-center {
    position: absolute;
-    left:80%;
+    left:60%;
     transform: translateX(-20%);
 }
 
