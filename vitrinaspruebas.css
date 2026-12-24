@@ -57,9 +57,9 @@ body {
 
 .search-center {
    position: absolute;
-    left:50%;
+    margin-left: 200px;
     transform: translateX(-20%);
-    margin-left: 1100px;
+  
 }
 
 .search-btn {
