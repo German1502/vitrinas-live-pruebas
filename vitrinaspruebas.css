@@ -222,22 +222,22 @@ display: none;
 }
 
 .search-btn {
-display: none;
+display: none !important;
 }
 
 .search-btn:hover {
-display: none;
+display: none !important;
 }
 
 
 .search-box input {
-display: none;
+display: none !important;
 }
 
 .search-box:hover input,
 .search-box:focus-within input {
 
-display: none;
+display: none !important;
 
 }
 
