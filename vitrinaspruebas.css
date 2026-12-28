@@ -294,8 +294,7 @@ display: none !important;
 
     position: relative;
     z-index: 10000;
-
-    width: 100%;
+    width: 80%;
     margin: 20px 100 0;
 }
 
