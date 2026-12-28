@@ -278,12 +278,11 @@ display: none !important;
 
 .logo {
     color: rgb(255, 204, 0);
-    margin-top: 200px;
-    text-align: center;
-    width: 500%;
+    margin-top: -50px;
+    margin-bottom: 300px;
+    width: 0%;
     height: auto;
-    margin-left:70px;
-    
+    margin-left: 460px;
 }
 
 
