@@ -286,17 +286,15 @@ display: none !important;
 
 .titulo-vitrinas-central {
     color:  rgb(255, 200, 0); / * dorado */   
-  
     font-size: 120px;
     font-weight: bold;
     letter-spacing: 4px;
     position: absolute;
     z-index: 10000;
     text-align: center;
-    margin-top: 0px;
+    margin-top: -150px;
     margin-bottom: 0px;
-    margin-left: 30px;
-    width: 30%;
+    margin-left: 740px;
 
 
 }
