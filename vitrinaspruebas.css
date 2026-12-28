@@ -286,11 +286,7 @@ display: none !important;
 }
 
 
-    .logo img {
-    display: block;
-    max-width: 170vw;
-    height: auto;
-}
+
 
 .titulo-vitrinas-central {
     color:  rgb(255, 200, 0);; / * dorado */   
