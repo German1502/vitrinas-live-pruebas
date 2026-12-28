@@ -284,13 +284,12 @@ display: none !important;
     height: auto;
     margin-left:70px;
     
-
-    }
+}
 
 
     .logo img {
     display: block;
-   
+    max-width: 70vw;
     height: auto;
 }
 
