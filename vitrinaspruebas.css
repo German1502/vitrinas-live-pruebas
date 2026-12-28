@@ -122,9 +122,9 @@ body {
 
 .logo {
     color: rgb(255, 204, 0);
-    margin-top: -50px;
+    margin-top: 50px;
     margin-bottom: 300px;
-    width: 0%;
+    width: 60%;
     height: auto;
     margin-left: 460px;
 }
