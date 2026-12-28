@@ -281,6 +281,7 @@ display: none !important;
     display: block;
     width: 80%;
     height: auto;
+    panding: 30px;
 
     margin: 40px auto 0;
 }
