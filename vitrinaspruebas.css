@@ -277,11 +277,19 @@ display: none !important;
 
 .logo {
     color: rgb(255, 204, 0);
-    display: block;
-    width: 100%;
+    margin-top: 50px;
+    margin-bottom: 200px;
+    width: 60%;
     height: auto;
-    panding: 10px;
-    margin: 40px auto 0;
+    margin-left: 460px;
+}
+
+
+
+.logo img {
+    display: block;
+    max-width: 40vw;
+    height: auto;
 }
 
 .titulo-vitrinas-central {
