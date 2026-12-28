@@ -274,7 +274,6 @@ display: none !important;
     
 
 
-
 .logo {
     color: rgb(255, 204, 0);
     margin-top: 50px;
@@ -283,7 +282,6 @@ display: none !important;
     height: auto;
     margin-left: 460px;
 }
-
 
 
 .logo img {
@@ -302,7 +300,7 @@ display: none !important;
     text-align: center;
     margin-top: -150px;
     margin-bottom: 0px;
-    margin-left: 740px;
+    margin-left: 540px;
 
 
 }
