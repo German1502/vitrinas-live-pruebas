@@ -454,7 +454,7 @@ body {
     font-size:1200px;
     font-weight: bold;
     letter-spacing: 4px;
-    position: absolute;
+    position: static;
     z-index: 10000;   
     margin-top: -150px;
     margin-bottom: 0px;
