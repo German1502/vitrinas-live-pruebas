@@ -136,17 +136,17 @@ body {
 }
 
 .titulo-vitrinas-central {
-.titulo-vitrinas-central {
-    color: gold;
-    font-size: 280px;
+    color:  rgb(255, 200, 0); / * dorado */   
+    font-size: 120px;
     font-weight: bold;
     letter-spacing: 4px;
-    position: relative;
+    position: absolute;
+    z-index: 10000;
     text-align: center;
-    margin: 25px auto 60px;
-    top: 0;
-    left: 0;
-}
+    margin-top: -150px;
+    margin-bottom: 0px;
+    margin-left: 740px;
+
 
 }
 
