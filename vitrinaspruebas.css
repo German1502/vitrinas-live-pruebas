@@ -219,6 +219,22 @@ body {
 
 
 @media (max-width: 1180px) {
+
+.logo {
+   
+    margin-top: 50px;
+    margin-bottom: 200px;
+    height: auto;
+    margin-left: 470px;
+}
+
+
+.logo img {
+    display: block;
+    max-width: 40vw;
+    height: auto;
+}
+
    
 }
 
