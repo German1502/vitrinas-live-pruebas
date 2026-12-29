@@ -450,7 +450,7 @@ body {
 
 .titulo-vitrinas-central {
     color:  rgb(255, 200, 0); / * dorado */   
-  
+    font-size: 120px;
     font-weight: bold;
     letter-spacing: 4px;
     position: absolute;
@@ -468,7 +468,7 @@ body {
     }
 
     .titulo-vitrinas-central {
-        font-size: 120px;
+       
     }
 
  
