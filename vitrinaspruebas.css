@@ -464,6 +464,17 @@ body {
 
 }
 
+    .logo img {
+        width: 35vw;
+    }
+
+    .titulo-vitrinas-central {
+        font-size: 26px;
+    }
+
+    .menu-right {
+        margin-right: 30px;
+    }
 
 
 
