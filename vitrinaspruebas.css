@@ -136,7 +136,7 @@ body {
 }
 
 .titulo-vitrinas-central {
-    color: gold;  
+    color:  rgb(255, 200, 0); 
     font-size: 120px !important;
     font-weight: bold;
     letter-spacing: 4px;
@@ -145,7 +145,7 @@ body {
     text-align: center;
     margin-top: -150px;
     margin-bottom: 0px;
-    margin-left: 740px;
+    margin-left: 700px;
 
 
 }
