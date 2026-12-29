@@ -136,17 +136,17 @@ body {
 }
 
 .titulo-vitrinas-central {
-    color:  rgb(255, 200, 0); / * dorado */   
-    font-size: 120px;
+.titulo-vitrinas-central {
+    color: gold;
+    font-size: 280px;
     font-weight: bold;
     letter-spacing: 4px;
-    position: absolute;
-    z-index: 10000;
+    position: relative;
     text-align: center;
-    margin-top: -150px;
-    margin-bottom: 0px;
-    margin-left: 740px;
-
+    margin: 25px auto 60px;
+    top: 0;
+    left: 0;
+}
 
 }
 
@@ -224,17 +224,6 @@ body {
 
 @media (max-width: 1180px) {
 
-.titulo-vitrinas-central {
-    color: gold;
-    font-size: 280px;
-    font-weight: bold;
-    letter-spacing: 4px;
-    position: relative;
-    text-align: center;
-    margin: 25px auto 60px;
-    top: 0;
-    left: 0;
-}
 
 }
 
