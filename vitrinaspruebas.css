@@ -222,20 +222,19 @@ body {
 
 
 
-
-
-
-
-
-
-
-
-
-
-
 @media (max-width: 1180px) {
 
-
+.titulo-vitrinas-central {
+    color: gold;
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    position: relative;
+    text-align: center;
+    margin: 25px auto 60px;
+    top: 0;
+    left: 0;
+}
 
 }
 
