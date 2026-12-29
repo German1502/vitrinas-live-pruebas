@@ -445,7 +445,6 @@ body {
 
 .logo img {
     display: block;
-    max-width: 40vw;
     height: auto;
 }
 
@@ -472,9 +471,7 @@ body {
         font-size: 26px;
     }
 
-    .menu-right {
-        margin-right: 30px;
-    }
+ 
 
 
 
