@@ -129,7 +129,6 @@ body {
 }
 
 
-
 .logo img {
     display: block;
     max-width: 40vw;
@@ -147,7 +146,6 @@ body {
     margin-top: -150px;
     margin-bottom: 0px;
     margin-left: 740px;
-
 
 
 }
@@ -297,7 +295,7 @@ display: none !important;
     position: absolute;
     z-index: 10000;
     text-align: center;
-    margin-top: 150px;
+    margin-top: 50px;
     margin-bottom: 0px;
     margin-left: 340px;
 
