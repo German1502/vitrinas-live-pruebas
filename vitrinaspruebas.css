@@ -220,34 +220,7 @@ body {
 
 @media (max-width: 1180px) {
 
-.logo {
-   
-    margin-top: 40px;
-    margin-bottom: 160px;
-    height: auto;
-    margin-left: 450px;
-}
 
-
-.logo img {
-    display: block;
-    max-width: 40vw;
-    height: auto;
-}
-
-.titulo-vitrinas-central {
-    color:  red; 
-    font-size: 120px !important;
-    font-weight: bold;
-    letter-spacing: 4px;
-    position: absolute;
-    z-index: 10000;
-    margin-top: -150px;
-    margin-bottom: 0px;
-    margin-left: 540px;
-
-
-}
 
 
    
