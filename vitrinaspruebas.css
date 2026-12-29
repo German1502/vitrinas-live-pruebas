@@ -345,35 +345,6 @@ body {
     color: white;
 }
 
-.logo {
-    color: rgb(255, 204, 0);
-    margin-top: 50px;
-    margin-bottom: 200px;
-    height: auto;
-    margin-left: 470px;
-}
-
-
-.logo img {
-    display: block;
-    max-width: 35vw;
-    height: auto;
-}
-
-.titulo-vitrinas-central {
-    color:  red;
-    font-size: 120px !important;
-    font-weight: bold;
-    letter-spacing: 4px;
-    position: absolute;
-    z-index: 10000;
-    text-align: center;
-    margin-top: -150px;
-    margin-bottom: 0px;
-    margin-left: 550px;
-
-
-}
 
 
 
