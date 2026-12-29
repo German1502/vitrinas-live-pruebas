@@ -222,7 +222,7 @@ body {
 
 .logo {
    
-    margin-top: 50px;
+    margin-top: 40px;
     margin-bottom: 200px;
     height: auto;
     margin-left: 470px;
@@ -237,7 +237,7 @@ body {
 
 .titulo-vitrinas-central {
     color:  gold;
-    font-size: 120px !important;
+    font-size: 110px !important;
     font-weight: bold;
     letter-spacing: 4px;
     position: absolute;
