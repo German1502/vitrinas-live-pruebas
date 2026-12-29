@@ -233,113 +233,20 @@ body {
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-@media (max-width: 768px) {
-
-.search-center {
-display: none;
-}
-
-.search-btn {
-display: none !important;
-}
-
-.search-btn:hover {
-display: none !important;
-}
-
-
-.search-box input {
-display: none !important;
-}
-.search-box {
-display: none !important;
-}
-    .search,
-    .lupa {
-        display: none !important;
-    }
-.search-box:hover input,
-.search-box:focus-within input {
-
-display: none !important;
-
-}
-
-    .logo-right img {
-
-        display: none;
-
-   }
-
-    .top-bar {
-        display: none:
-    }
-
-    .menu-right {
-        display: none;
-    }
-
-    .titulo-vitrinas {
-        display: none;
-    }
-    
-
-
-.logo {
-    color: rgb(255, 204, 0);
-    margin-top: 50px;
-    margin-bottom: 200px;
-    height: auto;
-    margin-left: 460px;
-}
-
-
-.logo img {
-    display: block;
-    max-width: 70vw;
-    height: auto;
-}
-
-.titulo-vitrinas-central {
-    color:  rgb(255, 200, 0); / * dorado */   
-    font-size: 120px;
-    font-weight: bold;
-    letter-spacing: 4px;
-    position: absolute;
-    z-index: 10000;
-    text-align: center;
-    margin-top: 50px;
-    margin-bottom: 0px;
-    margin-left: 340px;
-
-
-}
-
-
-    .footer {
-        display: none;
-    }
+@media (max-width: 1180px) {
 
 
 
 }
+
+
+
+
+
+
+
+
+
+
+
 
