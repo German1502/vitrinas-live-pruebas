@@ -216,9 +216,7 @@ body {
     background-color: gold;
     color: black;
 }
-.titulo-vitrinas-central {
-    color: lime !important;
-}
+
 
 @media (max-width: 1180px) {
 
