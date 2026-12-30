@@ -238,12 +238,10 @@ body {
 .titulo-vitrinas-central {
     color:  rgb(255, 200, 0);
     font-size:115px !important;
-    left: 50%;
+    left: 0px;
     transform: translateX(-50%);
     font-weight: bold;
     letter-spacing: 4px;
-    
-
     width: max-content;
    
 
