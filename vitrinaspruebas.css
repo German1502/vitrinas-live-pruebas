@@ -242,8 +242,8 @@ body {
     transform: translateX(-50%);
     font-weight: bold;
     letter-spacing: 4px;
-    position: absolute;
-    z-index: 10000;
+    
+
     width: max-content;
    
 
