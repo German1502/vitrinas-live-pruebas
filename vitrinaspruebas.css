@@ -254,7 +254,36 @@ body {
 .titulo-vitrinas-central {
     color: lime !important;
 }
+    body {
+        margin: 0;
+        padding: 0 !important;
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
 
+    .top-bar,
+    .titulo-vitrinas-central,
+    .footer {
+        display: none !important;
+    }
+
+    .logo {
+        margin: 0 !important;
+        padding: 0;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .logo img {
+        width: 80vw;
+        max-width: 350px;
+        height: auto;
+    }
+}
 
 }
 
