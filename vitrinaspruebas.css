@@ -219,6 +219,14 @@ body {
 
 
 @media (max-width: 1180px) {
+body {
+        margin: 0;
+        padding: 0 !important;
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
 
 .logo {
    
@@ -231,7 +239,7 @@ body {
 
 .logo img {
     display: block;
-    max-width: 40vw;
+    max-width: 80vw;
     height: auto;
 }
 
