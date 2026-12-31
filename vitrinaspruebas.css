@@ -251,9 +251,7 @@ body {
 
 @media (max-width: 480px) {
 
-.titulo-vitrinas-central {
-    color: lime !important;
-}
+
     body {
         margin: 0;
         padding: 0 !important;
