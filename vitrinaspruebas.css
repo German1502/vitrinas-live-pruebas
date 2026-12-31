@@ -272,12 +272,13 @@ body {
 
     /* TÍTULO CENTRAL */
 
-    .titulo-vitrinas-central {
-        position: relative !important;
-        margin: 25px auto auto 60px;
-        font-size: 28px !important;
-        text-align: center;
-    }
+   .titulo-vitrinas-central {
+    position: relative !important;
+    top: -80px !important;
+    left: 0 !important;
+    transform: none !important;
+    font-size: 40px !important;
+}
 
     /* FOOTER */
 
