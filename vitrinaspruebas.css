@@ -241,12 +241,19 @@ body {
  transform:translateX(-50);
  margin: -150px 0 0 0;
 }
+
+
+.titulo-vitrinas-central {
+    color: lime !important;
+}
    
 }
 
 @media (max-width: 740px) {
 
-
+.titulo-vitrinas-central {
+    color: lime !important;
+}
 
 
 }
