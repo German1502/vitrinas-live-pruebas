@@ -249,7 +249,7 @@ body {
    
 }
 
-@media (max-width: 740px) {
+@media (max-width: 480px) {
 
 .titulo-vitrinas-central {
     color: lime !important;
