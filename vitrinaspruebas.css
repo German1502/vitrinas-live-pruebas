@@ -283,7 +283,7 @@ body {
     /* TÍTULO CENTRAL */
 
    .titulo-vitrinas-central {
-    position: static !important;
+    position: relative !important;
     margin-top: -80px !important;
     margin-left: 20 !important;
     transform: none !important;
