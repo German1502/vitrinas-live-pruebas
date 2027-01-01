@@ -284,10 +284,10 @@ body {
 
    .titulo-vitrinas-central {
     position: static;
-    transform: none !important;
+    transform: none!important;
     margin: 0px;
     font-size: clamp(40px, 9vw, 115px) !important;
-    font/weight: bold;
+    font-weight: bold;
     letter-spacing: 4px;
     text-align: center;
     line-height: 1.05;
