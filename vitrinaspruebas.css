@@ -275,7 +275,7 @@ body {
    .titulo-vitrinas-central {
     position: relative !important;
     top: -80px !important;
-    left: 0 !important;
+    left: 20 !important;
     transform: none !important;
     font-size: 40px !important;
 }
